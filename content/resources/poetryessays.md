@@ -4,8 +4,6 @@ description: Guidelines on writing papers for the course.
 file: /courses/21l-704-studies-in-poetry-does-poetry-matter-fall-2002/a22d9d2ca7852ba0a6da940a56569daa_poetryessays.pdf
 file_size: 81539
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ocw_type: OCWFile
